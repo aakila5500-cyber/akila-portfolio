@@ -1,0 +1,113 @@
+
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    background: #080808;
+    color: #FFFFFF;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #080808, #101E35);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 65px 20px;
+    border-bottom: 2px solid #168BFF;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0 0 12px;
+    color: #FFFFFF;
+}
+
+header p {
+    color: #168BFF;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+/* Main Content */
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+/* Sections */
+section {
+    background: #111820;
+    padding: 28px;
+    margin: 25px 0;
+    border-radius: 14px;
+    border: 1px solid #253B50;
+    box-shadow: 0 5px 18px rgba(22, 139, 255, 0.08);
+}
+
+h2 {
+    color: #168BFF;
+    border-bottom: 2px solid #168BFF;
+    padding-bottom: 8px;
+}
+
+/* Project Card */
+.card {
+    background: #172337;
+    padding: 22px;
+    border-left: 5px solid #168BFF;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card h3 {
+    color: #55B5FF;
+}
+
+/* Footer */
+footer {
+    background: #05070D;
+    color: #AAB8CA;
+    text-align: center;
+    padding: 22px;
+    border-top: 1px solid #168BFF;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header {
+        padding: 40px 15px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
+
+/* Keyboard Focus */
+:focus-visible {
+    outline: 3px solid #168BFF;
+    outline-offset: 3px;
+}
